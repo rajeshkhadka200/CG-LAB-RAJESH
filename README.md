@@ -6,11 +6,11 @@ A collection of computer graphics lab work and related submissions.
 
 Name : Rajesh khadka
 
-Roll : 240146
+## Roll : 240146
 
 ## Repository Structure
 
-``` text
+```text
 CG-LAB-RAJESH/
 ├── Lab 01/
 ├── Lab 02/
@@ -40,10 +40,10 @@ Contains the completed Lab 02 work on triangle generation.
 
 ## Notes
 
--   Each lab is maintained in its own folder.
--   Refer to the individual lab files for implementation details and any
-    required instructions.
+- Each lab is maintained in its own folder.
+- Refer to the individual lab files for implementation details and any
+  required instructions.
 
-------------------------------------------------------------------------
+---
 
 **Repository:** `CG-LAB-RAJESH`
