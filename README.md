@@ -6,8 +6,9 @@ A collection of computer graphics lab work and related submissions.
 
 Name : Rajesh khadka
 
-## Roll : 240146
+Roll : 240146
 
+<hr>
 ## Repository Structure
 
 ```text
