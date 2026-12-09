@@ -2,6 +2,11 @@
 
 A collection of computer graphics lab work and related submissions.
 
+## Student Details
+
+Name : Rajesh khadka
+Roll : 240146
+
 ## Repository Structure
 
 ``` text
