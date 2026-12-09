@@ -1,0 +1,8 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMap": {
+    "c": "cd $dir && mkdir -p build && clang -Wno-writable-strings $fileName -o build/$fileNameWithoutExt -I/opt/homebrew/include -L/opt/homebrew/lib -lSDL3_bgi -lSDL3 && ./build/$fileNameWithoutExt",
+    "cpp": "cd $dir && mkdir -p build && clang++ -std=c++17 -Wno-writable-strings $fileName -o build/$fileNameWithoutExt -I/opt/homebrew/include -L/opt/homebrew/lib -lSDL3_bgi -lSDL3 && ./build/$fileNameWithoutExt"
+  }
+}
